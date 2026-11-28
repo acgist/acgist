@@ -9,7 +9,7 @@
 
 🔨 我的项目：[蜗牛](https://gitee.com/acgist/snail) [桃夭](https://gitee.com/acgist/taoyao) [采薇](https://gitee.com/acgist/caiwei)<br />
 🕒 在线时间：06~20<br />
-💗 兴趣爱好：笛子、国学、编程、财富、运动、摄像<br />
+💗 兴趣爱好：笛子、国学、编程、运动<br />
 📧 邮箱地址：[rei@acgist.com](mailto:rei@acgist.com)
 
 🌏 acgist:[https://www.acgist.com](https://www.acgist.com)<br />
